@@ -4,6 +4,12 @@ A comprehensive, modular web-based control panel for managing your Linux VPS ser
 
 **For:** Linux VPS / Cloud Servers
 
+![Dashboard showing uptime, CPU, memory and disk usage, system information and service status](docs/screenshots/dashboard.png)
+
+| File manager | Login |
+|---|---|
+| ![File manager with directory tree, toolbar and search](docs/screenshots/file-manager.png) | ![Login screen](docs/screenshots/login.jpg) |
+
 ## 🚀 Quick Start
 
 ```bash
